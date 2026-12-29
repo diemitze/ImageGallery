@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="Spt50.Client.props" />
+
+  <PropertyGroup>
+    <AssemblyName>ImageGallery</AssemblyName>
+    <RootNamespace>ImageGallery</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>20fpsguy</Authors>
+  </PropertyGroup>
+</Project>
